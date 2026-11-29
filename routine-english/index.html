@@ -123,7 +123,13 @@
       font-weight: 700; font-size: 16px; text-decoration: none;
     }
     .btn.ios { background: #fff; color: var(--key); }
-    .soon { font-size: 14px; opacity: .85; padding: 8px 14px; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; }
+    .soon {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 14px; padding: 8px 14px; border: 1px solid rgba(255,255,255,.5); border-radius: 999px;
+    }
+    /* 스토어 로고(컬러): App Store 파란 아이콘 · Google Play 네 가지 색 */
+    .logo { width: 22px; height: 22px; flex: none; }
+    .soon .logo { width: 17px; height: 17px; }
 
     section { padding: 64px 0; }
     section.alt { background: var(--bg); }
@@ -187,8 +193,8 @@
           <h1>스마트한<br />엄마표 원서 읽기 플래너</h1>
           <p class="lead">루틴만 한 번 만들면 오늘 읽을 원서가 자동으로 정해져요.<br />체크 한 번이면 읽은 책·회독·이해도가 차곡차곡 쌓여요.</p>
           <div class="stores">
-            <a class="btn ios" data-store="ios" href="https://apps.apple.com/app/id6837062110">App Store에서 무료로 받기</a>
-            <span class="soon">안드로이드 12월 출시 예정</span>
+            <a class="btn ios" data-store="ios" href="https://apps.apple.com/app/id6837062110"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="as1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1ACFFB"/><stop offset="1" stop-color="#1E6CF2"/></linearGradient></defs><rect width="24" height="24" rx="5.4" fill="url(#as1)"/><g stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"><path d="M9.4 5.6 15.9 17.2"/><path d="M14.6 5.6 8.1 17.2"/><path d="M5.8 14.4h12.4"/></g></svg>App Store에서 무료로 받기</a>
+            <span class="soon"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FFCE00" d="m17.2 8.6-3.4 3.4 3.4 3.4 4-2.3c.8-.5.8-1.7 0-2.2z"/><path fill="#00F076" d="M13.8 12 3.6 1.8c.3-.2.8-.2 1.2 0l12.4 6.8z"/><path fill="#F83C4B" d="M13.8 12 3.6 22.2c.3.2.8.2 1.2 0l12.4-6.8z"/></svg>안드로이드 12월 출시 예정</span>
           </div>
         </div>
         <div class="shot"><img src="img/01-today.jpg" alt="루틴영어 오늘 할 일 화면: 오늘 읽을 원서와 활동이 자동으로 정리된 모습" width="260" /></div>
@@ -302,8 +308,8 @@
         <h2>오늘부터 엄마표 영어를 루틴으로</h2>
         <p class="sec-lead">매일 조금씩, 꾸준히 쌓이는 기록을 확인해 보세요.</p>
         <div class="stores">
-          <a class="btn ios" data-store="ios" href="https://apps.apple.com/app/id6837062110">App Store에서 무료로 받기</a>
-          <span class="soon">안드로이드 12월 출시 예정</span>
+          <a class="btn ios" data-store="ios" href="https://apps.apple.com/app/id6837062110"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="as2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1ACFFB"/><stop offset="1" stop-color="#1E6CF2"/></linearGradient></defs><rect width="24" height="24" rx="5.4" fill="url(#as2)"/><g stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"><path d="M9.4 5.6 15.9 17.2"/><path d="M14.6 5.6 8.1 17.2"/><path d="M5.8 14.4h12.4"/></g></svg>App Store에서 무료로 받기</a>
+          <span class="soon"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FFCE00" d="m17.2 8.6-3.4 3.4 3.4 3.4 4-2.3c.8-.5.8-1.7 0-2.2z"/><path fill="#00F076" d="M13.8 12 3.6 1.8c.3-.2.8-.2 1.2 0l12.4 6.8z"/><path fill="#F83C4B" d="M13.8 12 3.6 22.2c.3.2.8.2 1.2 0l12.4-6.8z"/></svg>안드로이드 12월 출시 예정</span>
         </div>
       </div>
     </section>
