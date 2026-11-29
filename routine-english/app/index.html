@@ -17,7 +17,7 @@
     // 유입 정보(utm_*)는 App Store 캠페인 토큰(ct)이나 소개 페이지 주소로 그대로 넘긴다.
     var q = new URLSearchParams(location.search);
     var ct = q.get('utm_campaign') || q.get('utm_source') || 'landing_web_app_link';
-    var PT = ''; // TODO: App Store Connect 캠페인 링크의 pt 값(소개 페이지 index.html 과 같게).
+    var PT = '129858609'; // App Store Connect 캠페인 링크의 pt 값(제공자 ID). index.html · app/index.html 같게.
     var ua = navigator.userAgent || '';
     var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     var dest = isIOS

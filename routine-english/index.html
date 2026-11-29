@@ -338,7 +338,7 @@
     // 주소에 유입 정보(utm_*)가 있으면 그 캠페인을 ct로 이어서 넘기고, 없으면 'landing_web'.
     // (App Store Connect › 분석 › 획득 › 캠페인에서 웹에서 넘어간 설치가 보인다)
     var IOS_URL = 'https://apps.apple.com/app/apple-store/id6838542750';
-    var PT = ''; // TODO: App Store Connect 캠페인 링크의 pt 값(제공자 ID). 비어 있으면 ct만 붙인다.
+    var PT = '129858609'; // App Store Connect 캠페인 링크의 pt 값(제공자 ID). index.html · app/index.html 같게.
     var q = new URLSearchParams(location.search);
     var ct = q.get('utm_campaign') || q.get('utm_source') || 'landing_web';
     var iosHref = IOS_URL + '?' + (PT ? 'pt=' + PT + '&' : '') + 'ct=' + encodeURIComponent(ct) + '&mt=8';
