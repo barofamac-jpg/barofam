@@ -140,8 +140,10 @@
     p.sec-lead { color: var(--muted); margin: 0 0 32px; }
     .center { text-align: center; }
 
-    .pain { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    .pain div { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; font-size: 15px; }
+    /* 고민 목록: 가운데 세로 한 줄씩(카드 2×2는 글이 꺾여 눈에 잘 안 들어왔다). 왼쪽 물음표 동그라미로 '고민'임을 표시 */
+    .pain { display: flex; flex-direction: column; gap: 10px; max-width: 680px; margin: 0 auto; }
+    .pain div { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; font-size: 16px; font-weight: 500; line-height: 1.5; }
+    .pain div::before { content: "?"; flex: none; width: 28px; height: 28px; border-radius: 50%; background: #F1EAF8; color: var(--key); font-weight: 700; font-size: 15px; display: grid; place-items: center; }
 
     /* 글 칸을 넓게(3:2): 항목 한 줄이 두 줄로 떨어지지 않게. 그림은 260~300px라 좁은 칸에 충분 */
     .feature { display: grid; grid-template-columns: 3fr 2fr; gap: 40px; align-items: center; margin-bottom: 56px; }
@@ -190,7 +192,9 @@
       .hero h1 { font-size: 28px; }
       .hero h1 .kicker { font-size: 16px; margin-bottom: 4px; }
       h2 { font-size: 26px; } /* 휴대폰은 예전 크기 그대로(데스크톱만 32) */
-      .pain, .steps { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+      .pain div { font-size: 15px; align-items: flex-start; }
+      p.sec-lead br { display: none; } /* 휴대폰은 좁아서 강제 줄바꿈이 오히려 어색하게 끊긴다 */
       section { padding: 48px 0; }
     }
   </style>
