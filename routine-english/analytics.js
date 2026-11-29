@@ -9,10 +9,12 @@
  * ──────────────────────────────────────────────────────────
  *
  * 한국 서비스라 EU 동의 배너 없이 바로 통계를 시작합니다(기획자 결정 2026-11-29).
- * 스토어 이동은 index.html 에서 window.reGa('store_click', {...}) 로 남깁니다.
+ * 스토어 버튼 클릭은 이벤트 store_download_click 으로 남깁니다(기획자 지정 2026-11-29):
+ *   store_type      app_store / google_play
+ *   button_location hero_top(상단 버튼) / bottom_cta(하단 버튼) / auto_open(아이폰 자동 이동) / app_link(짧은 주소 /app)
  */
 (function () {
-  var GA_ID = 'G-XXXXXXXXXX'; // TODO: 루틴영어 웹 데이터 스트림 측정 ID
+  var GA_ID = 'G-HF4B9M21DX'; // 루틴영어 웹 데이터 스트림 측정 ID
   window.reGa = function () {}; // GA가 없으면 아무것도 안 함
   if (!GA_ID || GA_ID.indexOf('XXXX') !== -1) return;
   var s = document.createElement('script');
