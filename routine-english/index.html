@@ -92,6 +92,17 @@
         linear-gradient(135deg, #3F1868 0%, #6A31A2 48%, #9B45C9 100%);
       color: #fff; padding: 56px 0 64px; overflow: hidden; position: relative;
     }
+    /* 배경에 흰 앱 로고를 크게, 아주 흐리게(공유 카드 머리띠와 같은 느낌). 글·버튼보다 뒤에 둔다. */
+    .hero::before {
+      content: ""; position: absolute; z-index: 0; pointer-events: none;
+      width: 560px; height: 560px; right: -120px; top: -140px;
+      background: url(img/logo-white.png) center / contain no-repeat;
+      opacity: .08;
+    }
+    .hero .wrap { position: relative; z-index: 1; }
+    @media (max-width: 760px) {
+      .hero::before { width: 380px; height: 380px; right: -140px; top: -90px; }
+    }
     /* 휴대폰 화면 뒤 부드러운 빛 */
     .hero .shot { position: relative; }
     .hero .shot::before {
@@ -237,11 +248,23 @@
 
         <div class="feature rev">
           <div class="txt">
+            <h3>오늘 한 일을 카드로 공유</h3>
+            <ul>
+              <li>오늘 한 활동이 예쁜 카드 이미지로 정리돼요</li>
+              <li>카톡·인스타·카페에 바로 공유하거나 사진으로 저장</li>
+              <li>하기 전엔 '오늘 할 일' 체크리스트로 가족에게 보내기</li>
+            </ul>
+          </div>
+          <img src="img/share-card.png" alt="루틴영어 공유 카드: 오늘 완료한 집중듣기·흘려듣기·따라읽기와 일지, 연속 기록" loading="lazy" width="300" style="border-radius:16px;box-shadow:none" />
+        </div>
+
+        <div class="feature">
+          <div class="txt">
             <h3>읽은 기록과 성장이 한눈에</h3>
             <ul>
               <li>주간·월간·연간 달성률과 연속 기록</li>
               <li>읽은 원서 목록과 책별 이해도 변화</li>
-              <li>오늘 한 활동을 이미지로 공유해 인증까지</li>
+              <li>도장 받은 날과 활동별 기록</li>
             </ul>
           </div>
           <img src="img/03-report.jpg" alt="리포트 화면: 달성률, 연속 기록, 읽은 원서" loading="lazy" width="260" />
