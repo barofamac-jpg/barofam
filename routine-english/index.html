@@ -59,7 +59,7 @@
       { "@type": "Question", "name": "아이가 여러 명이어도 쓸 수 있나요?",
         "acceptedAnswer": { "@type": "Answer", "text": "네. 아이마다 루틴과 기록을 따로 관리하고, 화면 오른쪽 위에서 아이를 바꿀 수 있어요." } },
       { "@type": "Question", "name": "로그인해야 하나요?",
-        "acceptedAnswer": { "@type": "Answer", "text": "로그인 없이 바로 시작할 수 있어요. 구글·애플로 로그인하면 휴대폰을 바꾸거나 앱을 다시 설치해도 기록이 이어져요." } },
+        "acceptedAnswer": { "@type": "Answer", "text": "로그인 없이 바로 시작할 수 있어요. 다만, 구글·애플로 로그인하면 휴대폰을 바꾸거나 앱을 다시 설치해도 기록이 유지되니 로그인하고 이용하는 것을 권장해요." } },
       { "@type": "Question", "name": "안드로이드에서도 쓸 수 있나요?",
         "acceptedAnswer": { "@type": "Answer", "text": "안드로이드 버전은 12월에 출시될 예정이에요. 지금은 아이폰·아이패드(App Store)에서 받을 수 있어요." } }
     ]
@@ -86,11 +86,8 @@
     header.top b { font-size: 17px; }
 
     .hero {
-      /* 키 컬러 → 밝은 보라 → 연한 자주(밝은 톤) 위에, 오른쪽 위 은은한 빛과 왼쪽 아래 분홍빛을 겹쳐 입체감 */
-      background:
-        radial-gradient(circle at 82% 18%, rgba(255,255,255,.28) 0, rgba(255,255,255,0) 40%),
-        radial-gradient(circle at 8% 92%, rgba(255,170,225,.32) 0, rgba(255,170,225,0) 45%),
-        linear-gradient(135deg, #6A31A2 0%, #8A42C2 50%, #B565DE 100%);
+      /* 상단 배경: 기획자 시안(자료/Frame 68.svg) — 키 컬러 톤 그라데이션 + 큰 곡선 면 */
+      background: #3E1954 url(img/hero-bg.svg) center / cover no-repeat;
       color: #fff; padding: 56px 0 64px; overflow: hidden; position: relative;
     }
     /* 배경에 흰 앱 로고를 크게, 아주 흐리게(공유 카드 머리띠와 같은 느낌). 글·버튼보다 뒤에 둔다. */
@@ -199,7 +196,7 @@
       <div class="wrap">
         <div>
           <h1>스마트한<br />엄마표 원서 읽기 플래너</h1>
-          <p class="lead">루틴만 한 번 만들면 오늘 읽을 원서가 자동으로 정해져요.<br />체크 한 번이면 읽은 책·회독·이해도가 차곡차곡 쌓여요.</p>
+          <p class="lead">루틴만 한 번 만들면, 오늘 읽을 원서가 자동으로 정해지고<br />체크 한 번이면, 읽은 책·회독·이해도가 차곡차곡 쌓여요.</p>
           <div class="stores">
             <a class="btn ios" data-store="ios" href="https://apps.apple.com/app/id6838542750"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="as1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1ACFFB"/><stop offset="1" stop-color="#1E6CF2"/></linearGradient></defs><rect width="24" height="24" rx="5.4" fill="url(#as1)"/><g stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"><path d="M9.4 5.6 15.9 17.2"/><path d="M14.6 5.6 8.1 17.2"/><path d="M5.8 14.4h12.4"/></g></svg>App Store에서 무료로 받기</a>
             <span class="soon"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FFCE00" d="m17.2 8.6-3.4 3.4 3.4 3.4 4-2.3c.8-.5.8-1.7 0-2.2z"/><path fill="#00F076" d="M13.8 12 3.6 1.8c.3-.2.8-.2 1.2 0l12.4 6.8z"/><path fill="#F83C4B" d="M13.8 12 3.6 22.2c.3.2.8.2 1.2 0l12.4-6.8z"/></svg>안드로이드 12월 출시 예정</span>
@@ -235,7 +232,7 @@
               <li>못 한 날은 미루기, 집에 없는 책은 빼기로 간단하게</li>
             </ul>
           </div>
-          <img src="img/01-today.jpg" alt="오늘 할 일 화면" loading="lazy" width="260" />
+          <img src="img/01-today-crop.jpg" alt="오늘 할 일 화면" loading="lazy" width="260" />
         </div>
 
         <div class="feature rev">
@@ -246,7 +243,7 @@
               <li>요일, 하루 분량, 목표 회독 수를 정할 수 있어요</li>
             </ul>
           </div>
-          <img src="img/02-routine.jpg" alt="루틴 화면: 집중듣기·흘려듣기 등 활동별 루틴" loading="lazy" width="260" />
+          <img src="img/02-routine-crop.jpg" alt="루틴 화면: 집중듣기·흘려듣기 등 활동별 루틴" loading="lazy" width="260" />
         </div>
 
         <div class="feature">
@@ -258,7 +255,7 @@
               <li>최근 읽은 책과 비슷한 책, 다음 단계 세트 추천</li>
             </ul>
           </div>
-          <img src="img/04-library.jpg" alt="라이브러리 화면: 원서·세트 검색과 단계별 추천" loading="lazy" width="260" />
+          <img src="img/04-library-crop.jpg" alt="라이브러리 화면: 원서·세트 검색과 단계별 추천" loading="lazy" width="260" />
         </div>
 
         <div class="feature rev">
@@ -282,7 +279,7 @@
               <li>도장 받은 날과 활동별 기록</li>
             </ul>
           </div>
-          <img src="img/03-report.jpg" alt="리포트 화면: 달성률, 연속 기록, 읽은 원서" loading="lazy" width="260" />
+          <img src="img/03-report-crop.jpg" alt="리포트 화면: 달성률, 연속 기록, 읽은 원서" loading="lazy" width="260" />
         </div>
       </div>
     </section>
@@ -306,7 +303,7 @@
         <details><summary>어떤 책으로 루틴을 만들 수 있나요?</summary><p>리더스북·챕터북 등 영어 원서 3,900여 권과 190여 개 세트가 들어 있어요. 목록에 없는 책이나 집에 있는 교재는 직접 등록할 수 있어요.</p></details>
         <details><summary>집중듣기, 흘려듣기도 관리할 수 있나요?</summary><p>네. 집중듣기·흘려듣기·따라읽기·혼자읽기·필사·단어 등 활동별로 루틴을 만들 수 있고, 흘려듣기처럼 시간으로 하는 활동은 분 단위로 기록해요.</p></details>
         <details><summary>아이가 여러 명이어도 쓸 수 있나요?</summary><p>네. 아이마다 루틴과 기록을 따로 관리하고, 화면 오른쪽 위에서 아이를 바꿀 수 있어요.</p></details>
-        <details><summary>로그인해야 하나요?</summary><p>로그인 없이 바로 시작할 수 있어요. 구글·애플로 로그인하면 휴대폰을 바꾸거나 앱을 다시 설치해도 기록이 이어져요.</p></details>
+        <details><summary>로그인해야 하나요?</summary><p>로그인 없이 바로 시작할 수 있어요. 다만, 구글·애플로 로그인하면 휴대폰을 바꾸거나 앱을 다시 설치해도 기록이 유지되니 로그인하고 이용하는 것을 권장해요.</p></details>
         <details><summary>안드로이드에서도 쓸 수 있나요?</summary><p>안드로이드 버전은 12월에 출시될 예정이에요. 지금은 아이폰·아이패드(App Store)에서 받을 수 있어요.</p></details>
       </div>
     </section>
