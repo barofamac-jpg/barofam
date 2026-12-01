@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Split All — Privacy Policy</title>
+<style>
+  :root {
+    --text: #2f2f33;
+    --muted: #6f6f78;
+    --faint: #9a9aa4;
+    --line: #e4e4ea;
+    --bg: #ffffff;
+    --card: #fafafc;
+    --accent: #d84315;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: .2px;
+  }
+  .dots { display: inline-flex; gap: 4px; align-items: flex-end; }
+  .dots i {
+    width: 12px; height: 12px; border-radius: 50%;
+    display: block;
+  }
+  .dots i:first-child { background: var(--accent); }
+  .dots i:nth-child(2) { background: #ff7043; width: 9px; height: 9px; align-self: flex-end; }
+  .dots i:last-child { background: #ffa270; width: 7px; height: 7px; align-self: flex-end; }
+
+  select {
+    padding: 7px 10px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--text);
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  h1 { font-size: 26px; margin: 28px 0 6px; letter-spacing: -.2px; }
+  .effective { margin: 0 0 28px; color: var(--faint); font-size: 14px; }
+
+  h2 {
+    font-size: 17px;
+    margin: 32px 0 8px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-inline-start: 20px; }
+  li { margin-bottom: 6px; }
+
+  .callout {
+    margin: 24px 0;
+    padding: 16px 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    font-weight: 600;
+  }
+
+  a { color: var(--accent); }
+
+  footer {
+    margin-top: 44px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--faint);
+    font-size: 13px;
+  }
+
+  /* 선택된 언어만 보여준다 */
+  section[data-lang] { display: none; }
+  section[data-lang].active { display: block; }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #e8e8ee; --muted: #a6a6b2; --faint: #7c7c88;
+      --line: #2c2c34; --bg: #16161a; --card: #1e1e24;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <span class="dots"><i></i><i></i><i></i></span>
+      Split All
+    </div>
+    <select id="langSelect" aria-label="Language">
+      <option value="en">English</option>
+      <option value="ko">한국어</option>
+      <option value="ja">日本語</option>
+    </select>
+  </header>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section data-lang="en" dir="ltr">
+    <h1>Privacy Policy</h1>
+    <p class="effective">Effective date: December 1, 2026</p>
+
+    <div class="callout">
+      Split All collects no personal information. Your records stay on your device. On iPhone, the app shows non-personalized ads provided by Google AdMob.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p><strong>We collect no personal information.</strong> The app has no sign-up, no login, and no user accounts. We never ask for your name, email address, phone number, contacts, or precise location. The app sends no usage statistics to us.</p>
+    <p>On iPhone, the app shows a banner ad at the bottom of the screen and, only when you choose “Watch an ad to continue,” a rewarded video ad. These ads are provided by Google AdMob. To show ads and prevent ad fraud, AdMob receives the following from your device:</p>
+    <ul>
+      <li>Device model, operating system version, app version, and language setting</li>
+      <li>IP address (used to estimate an approximate, country-level location)</li>
+      <li>Ad interactions — whether an ad was shown, tapped, or watched to the end</li>
+      <li>Diagnostic information about the ad SDK, such as crashes and performance</li>
+      <li>Provided by: Google AdMob (Google LLC)</li>
+    </ul>
+    <p>All ads are non-personalized and limited to content rated for parental guidance (PG) or lower. The app does not ask for permission to track you (App Tracking Transparency), so Apple's advertising identifier (IDFA) is not available to the app or to AdMob.</p>
+
+    <h2>2. Data Stored on Your Device</h2>
+    <p>The app saves the following only on your device, so your progress is still there the next time you play:</p>
+    <ul>
+      <li>Your best records — the top 10 runs with score, level reached, and date</li>
+      <li>Which levels you have cleared and the stars earned on each</li>
+    </ul>
+    <p>This data is never sent to us or to anyone else. Deleting the app deletes it.</p>
+
+    <h2>3. Internet Access</h2>
+    <p>The game itself works entirely offline. The internet is used only to load the ads described above.</p>
+
+    <h2>4. Permissions</h2>
+    <p>The app requests no permissions. It does not access your camera, microphone, photos, location, or contacts.</p>
+
+    <h2>5. Third Parties</h2>
+    <p>We do not sell or share your information with anyone. Ads are provided by Google LLC through AdMob; see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Split All is suitable for all ages but is not directed specifically at children. We collect no personal information from anyone, children included. Ads are non-personalized, limited to PG content, and we do not track users across other apps or websites.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>If a future version of the app adds new features that handle data, we will update this policy before releasing that version, and change the effective date above.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions about this policy are welcome.</p>
+    <ul>
+      <li>Responsible person: Huijeong Bae</li>
+      <li>Email: <a href="mailto:baro3h.fam@gmail.com">baro3h.fam@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <!-- ===================== 한국어 ===================== -->
+  <section data-lang="ko" dir="ltr">
+    <h1>개인정보처리방침</h1>
+    <p class="effective">시행일: 2026년 12월 1일</p>
+
+    <div class="callout">
+      Split All은 개인정보를 수집하지 않습니다. 기록은 기기 안에만 저장됩니다. iPhone에서는 Google AdMob이 제공하는 맞춤형이 아닌 광고를 보여줍니다.
+    </div>
+
+    <h2>1. 수집하는 정보</h2>
+    <p><strong>개인정보는 수집하지 않습니다.</strong> 회원가입도, 로그인도, 계정도 없습니다. 이름, 이메일, 전화번호, 연락처, 정확한 위치를 요구하지 않습니다. 이용 통계도 저희에게 전송하지 않습니다.</p>
+    <p>iPhone에서는 화면 아래에 배너 광고가 표시되고, 이용자가 ‘광고 보고 이어서 하기’를 직접 누를 때에만 보상형 동영상 광고가 표시됩니다. 이 광고는 Google AdMob이 제공합니다. 광고를 보여주고 부정 클릭을 막기 위해 AdMob은 기기에서 다음 정보를 받습니다.</p>
+    <ul>
+      <li>기기 종류, 운영체제 버전, 앱 버전, 언어 설정</li>
+      <li>IP 주소 (국가 수준의 대략적인 위치를 추정하는 데 사용)</li>
+      <li>광고 반응 — 광고가 표시되었는지, 눌렸는지, 끝까지 시청했는지</li>
+      <li>광고 도구의 충돌·성능 같은 진단 정보</li>
+      <li>제공: Google AdMob (Google LLC)</li>
+    </ul>
+    <p>모든 광고는 맞춤형이 아니며, 보호자 지도(PG) 이하 등급의 광고만 표시됩니다. 앱은 추적 허용(App Tracking Transparency)을 요청하지 않으므로, 앱과 AdMob 모두 Apple 광고 식별자(IDFA)를 받지 않습니다.</p>
+
+    <h2>2. 기기에 저장되는 정보</h2>
+    <p>다음에 이어서 즐길 수 있도록 아래 정보만 기기 안에 저장합니다.</p>
+    <ul>
+      <li>최고 기록 — 상위 10판의 점수, 도달 레벨, 날짜</li>
+      <li>깬 레벨과 레벨별로 받은 별</li>
+    </ul>
+    <p>이 정보는 저희나 다른 누구에게도 전송되지 않으며, 앱을 삭제하면 함께 지워집니다.</p>
+
+    <h2>3. 인터넷 연결</h2>
+    <p>게임 자체는 인터넷 없이 동작합니다. 인터넷은 위에서 설명한 광고를 불러올 때만 사용합니다.</p>
+
+    <h2>4. 앱 접근 권한</h2>
+    <p>앱은 어떤 권한도 요청하지 않습니다. 카메라, 마이크, 사진, 위치, 연락처에 접근하지 않습니다.</p>
+
+    <h2>5. 제3자 제공</h2>
+    <p>이용자의 정보를 판매하거나 제3자에게 제공하지 않습니다. 광고는 Google LLC가 AdMob을 통해 제공합니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google이 서비스를 사용하는 사이트나 앱의 정보를 사용하는 방법</a>과 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고하시기 바랍니다.</p>
+
+    <h2>6. 아동의 개인정보</h2>
+    <p>Split All은 모든 연령이 이용할 수 있지만 아동만을 대상으로 한 앱은 아닙니다. 아동을 포함해 누구의 개인정보도 수집하지 않습니다. 광고는 맞춤형이 아니며 보호자 지도(PG) 등급 이하로 제한되고, 다른 앱이나 웹사이트에 걸쳐 이용자를 추적하지 않습니다.</p>
+
+    <h2>7. 방침의 변경</h2>
+    <p>앞으로 데이터를 다루는 새로운 기능이 추가될 경우, 해당 버전을 배포하기 전에 이 방침을 갱신하고 위 시행일을 변경합니다.</p>
+
+    <h2>8. 문의</h2>
+    <p>이 방침에 대해 궁금한 점이 있으면 연락해 주세요.</p>
+    <ul>
+      <li>개인정보 보호책임자: 배희정</li>
+      <li>이메일: <a href="mailto:baro3h.fam@gmail.com">baro3h.fam@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <!-- ===================== 日本語 ===================== -->
+  <section data-lang="ja" dir="ltr">
+    <h1>プライバシーポリシー</h1>
+    <p class="effective">施行日：2026年12月1日</p>
+
+    <div class="callout">
+      Split All は個人情報を収集しません。記録は端末の中だけに保存されます。iPhone では Google AdMob が提供するパーソナライズされていない広告を表示します。
+    </div>
+
+    <h2>1. 収集する情報</h2>
+    <p><strong>個人情報は収集しません。</strong>会員登録、ログイン、アカウントはありません。氏名、メールアドレス、電話番号、連絡先、正確な位置情報を求めることはありません。利用統計も当方には送信しません。</p>
+    <p>iPhone では画面下部にバナー広告を表示し、ユーザーが「広告を見て続ける」を自分で押したときにのみリワード動画広告を表示します。これらの広告は Google AdMob が提供します。広告の表示と不正防止のため、AdMob は端末から次の情報を受け取ります。</p>
+    <ul>
+      <li>端末の機種、OS のバージョン、アプリのバージョン、言語設定</li>
+      <li>IP アドレス（国単位のおおよその位置の推定に使用）</li>
+      <li>広告への反応 ― 広告が表示されたか、タップされたか、最後まで視聴されたか</li>
+      <li>広告ツールのクラッシュやパフォーマンスなどの診断情報</li>
+      <li>提供元：Google AdMob（Google LLC）</li>
+    </ul>
+    <p>すべての広告はパーソナライズされておらず、保護者の指導（PG）以下の広告のみが表示されます。アプリはトラッキングの許可（App Tracking Transparency）を求めないため、アプリも AdMob も Apple の広告識別子（IDFA）を受け取りません。</p>
+
+    <h2>2. 端末に保存される情報</h2>
+    <p>次回も続きから遊べるよう、次の情報だけを端末内に保存します。</p>
+    <ul>
+      <li>ベスト記録 ― 上位10回分のスコア、到達レベル、日付</li>
+      <li>クリアしたレベルと、レベルごとに獲得した星</li>
+    </ul>
+    <p>これらの情報は当方や第三者に送信されることはなく、アプリを削除すると一緒に消去されます。</p>
+
+    <h2>3. インターネット接続</h2>
+    <p>ゲーム自体はインターネットなしで動作します。インターネットは上記の広告を読み込むときにのみ使用します。</p>
+
+    <h2>4. アプリの権限</h2>
+    <p>アプリは権限を一切要求しません。カメラ、マイク、写真、位置情報、連絡先にはアクセスしません。</p>
+
+    <h2>5. 第三者への提供</h2>
+    <p>ユーザーの情報を販売したり第三者に提供したりすることはありません。広告は Google LLC が AdMob を通じて提供します。詳しくは<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google によるサイトやアプリの情報の使用方法</a>および<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a>をご覧ください。</p>
+
+    <h2>6. お子様のプライバシー</h2>
+    <p>Split All はすべての年齢の方が遊べますが、お子様だけを対象としたアプリではありません。お子様を含め、どなたの個人情報も収集しません。広告はパーソナライズされておらず PG 以下に制限され、他のアプリやウェブサイトをまたいでユーザーを追跡することはありません。</p>
+
+    <h2>7. ポリシーの変更</h2>
+    <p>今後、データを扱う新しい機能を追加する場合は、そのバージョンを配信する前に本ポリシーを更新し、上記の施行日を変更します。</p>
+
+    <h2>8. お問い合わせ</h2>
+    <p>本ポリシーについてご不明な点があればお気軽にご連絡ください。</p>
+    <ul>
+      <li>個人情報保護責任者：Huijeong Bae</li>
+      <li>メール：<a href="mailto:baro3h.fam@gmail.com">baro3h.fam@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <footer>© barofam</footer>
+</div>
+
+<script>
+  // 번역이 준비된 언어들. 이 목록에 없으면 영어로 보여준다.
+  var SUPPORTED = ['en', 'ko', 'ja'];
+
+  var select = document.getElementById('langSelect');
+
+  // 브라우저(=기기)에 설정된 언어 중 번역이 있는 첫 번째를 고른다.
+  // 지역까지 따지지 않고 언어 코드만 본다. ko-KR 도 zh-TW 도 각각 ko, zh 로 취급한다.
+  function detect() {
+    var list = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < list.length; i++) {
+      var code = String(list[i] || '').toLowerCase().split('-')[0];
+      if (SUPPORTED.indexOf(code) !== -1) return code;
+    }
+    return 'en';
+  }
+
+  function show(lang) {
+    var sections = document.querySelectorAll('section[data-lang]');
+    for (var i = 0; i < sections.length; i++) {
+      var match = sections[i].getAttribute('data-lang') === lang;
+      sections[i].classList.toggle('active', match);
+      if (match) {
+        document.documentElement.lang = lang;
+        document.documentElement.dir = sections[i].getAttribute('dir') || 'ltr';
+      }
+    }
+    select.value = lang;
+  }
+
+  select.addEventListener('change', function () { show(select.value); });
+  show(detect());
+</script>
+</body>
+</html>
