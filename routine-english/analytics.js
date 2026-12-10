@@ -2,9 +2,9 @@
  * 루틴영어 소개 페이지 전용 Google Analytics 4 (앱 소개 웹, 한국어만).
  *
  * ── 설정 방법 ──────────────────────────────────────────────
- * 아래 GA_ID 를 "루틴영어 웹" 데이터 스트림의 측정 ID(G-XXXXXXXXXX)로 바꾸세요.
- * 권장: 앱(Firebase momeng)과 "같은 GA4 속성"에 웹 데이터 스트림을 추가하면
- *       웹 방문 → 설치 → 앱 사용까지 한 속성에서 볼 수 있습니다.
+ * GA_ID 는 웹 전용 GA4 속성 "루틴영어 웹"의 측정 ID 입니다.
+ * 2026-12-11 앱 속성(Firebase momeng)에서 분리 — 웹에 로그인이 없어 합쳐도 이점이 적고,
+ * 앱 활성 사용자 보기가 섞여서(기획자 결정). 이전 웹 기록은 앱 속성의 웹 스트림(G-HF4B9M21DX)에 남아 있음.
  * GA_ID 가 비어 있으면(placeholder) 아무 것도 로드하지 않습니다.
  * ──────────────────────────────────────────────────────────
  *
@@ -14,7 +14,7 @@
  *   button_location hero_top(상단 버튼) / bottom_cta(하단 버튼) / auto_open(아이폰 자동 이동) / app_link(짧은 주소 /app)
  */
 (function () {
-  var GA_ID = 'G-HF4B9M21DX'; // 루틴영어 웹 데이터 스트림 측정 ID
+  var GA_ID = 'G-JVPDWGZ4CT'; // 루틴영어 웹(웹 전용 속성) 측정 ID
   window.reGa = function () {}; // GA가 없으면 아무것도 안 함
   if (!GA_ID || GA_ID.indexOf('XXXX') !== -1) return;
   var s = document.createElement('script');
