@@ -177,12 +177,21 @@
   </div></div>
   <footer><div class="wrap">&copy; barofam · <a href="../../">루틴영어 소개</a> · <a href="../../books/">추천 원서</a></div></footer>
   <script>
-    // 검색으로 정보를 보러 온 페이지라 랜딩처럼 App Store 자동 이동은 하지 않는다.
-    var iosHref = 'https://apps.apple.com/app/apple-store/id6838542750?pt=129858609&mt=8&ct=seo_nate_the_great';
+    // 설치 버튼 링크. 검색으로 정보를 보러 온 페이지라 랜딩처럼 App Store 자동 이동은 하지 않는다.
+    //  - App Store: utm을 읽지 않아서 캠페인 토큰 ct(=utm_campaign 역할)로 페이지를 구분한다 → App Store Connect › 획득 › 캠페인
+    //  - Google Play(PLAY_URL이 있고 안드로이드 기기일 때): referrer 안에 utm을 넣는다 → Play Console 획득 보고서
+    //    utm_content = 버튼 위치(seo_set 본문 · seo_footer 하단 띠 · seo_index 모음 페이지)
+    var CT = 'seo_nate_the_great';
+    var PLAY_URL = '';
+    var isAndroid = /Android/i.test(navigator.userAgent || '');
     document.querySelectorAll('a[data-store="ios"]').forEach(function (a) {
-      a.href = iosHref;
+      var loc = a.getAttribute('data-loc');
+      var play = PLAY_URL && isAndroid;
+      a.href = play
+        ? PLAY_URL + '&referrer=' + encodeURIComponent('utm_source=barofam_seo&utm_medium=web_button&utm_campaign=' + CT + '&utm_content=' + loc)
+        : 'https://apps.apple.com/app/apple-store/id6838542750?pt=129858609&mt=8&ct=' + CT;
       a.addEventListener('click', function () {
-        window.reGa('store_download_click', { store_type: 'app_store', button_location: a.getAttribute('data-loc') });
+        window.reGa('store_download_click', { store_type: play ? 'google_play' : 'app_store', button_location: loc });
       });
     });
   </script>
