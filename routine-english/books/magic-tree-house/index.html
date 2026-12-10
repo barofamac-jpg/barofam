@@ -161,9 +161,17 @@
       <p class="note">AR·Lexile은 공식 수치 기준이며, 확인되지 않은 값은 '-'로 표시했어요.</p>
     </section>
 
-    <div class="cta">
-      <p>이 40권, 오늘은 어떤 책을 읽을지<br><b>루틴영어가 매일 정해 드려요.</b></p>
-      <a class="btn" data-store="ios" data-loc="seo_set" href="https://apps.apple.com/app/id6838542750">이 세트로 루틴 만들기 (무료)</a>
+    <div class="cta" data-cta="a_today">
+      <p>책은 들였는데, 오늘은 뭘 읽어 줘야 할지 매일 고민되시죠?<br><b>이 40권, 읽을 순서와 하루 분량을 루틴영어가 정해 드려요.</b></p>
+      <a class="btn" data-store="ios" data-loc="seo_set" href="https://apps.apple.com/app/id6838542750">오늘 읽을 책 받아보기 (무료)</a>
+    </div>
+    <div class="cta" data-cta="b_progress" hidden>
+      <p>40권 중에 어디까지 읽었더라… 헷갈리신 적 있죠?<br><b>읽은 책은 기록되고, 오늘 읽을 책만 딱 보여요.</b></p>
+      <a class="btn" data-store="ios" data-loc="seo_set" href="https://apps.apple.com/app/id6838542750">이 세트 진도 관리 시작하기 (무료)</a>
+    </div>
+    <div class="cta" data-cta="c_habit" hidden>
+      <p>엄마표 영어, 시작보다 어려운 건 매일 이어 가는 거예요.<br><b>이 40권, 하루 분량대로 루틴영어가 매일 챙겨 드려요.</b></p>
+      <a class="btn" data-store="ios" data-loc="seo_set" href="https://apps.apple.com/app/id6838542750">이 세트로 매일 루틴 만들기 (무료)</a>
     </div>
 
     <section>
@@ -192,6 +200,26 @@
     var CT = 'seo_magic_tree_house';
     var PLAY_URL = '';
     var isAndroid = /Android/i.test(navigator.userAgent || '');
+    // 문구 실험: 처음 온 방문자에게 무작위로 하나를 정해 기기에 저장(다른 세트 페이지에서도 같은 문구)
+    var ctas = document.querySelectorAll('.cta[data-cta]');
+    var variant = '';
+    if (ctas.length) {
+      var ids = Array.prototype.map.call(ctas, function (el) { return el.getAttribute('data-cta'); });
+      try { variant = localStorage.getItem('re_cta_variant') || ''; } catch (e) {}
+      if (ids.indexOf(variant) === -1) {
+        variant = ids[Math.floor(Math.random() * ids.length)];
+        try { localStorage.setItem('re_cta_variant', variant); } catch (e) {}
+      }
+      ctas.forEach(function (el) { el.hidden = el.getAttribute('data-cta') !== variant; });
+      // 문구가 실제로 화면에 보였을 때만 1번 기록(스크롤을 안 내린 방문은 빼야 클릭률이 정확함)
+      var shown = document.querySelector('.cta[data-cta="' + variant + '"]');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) {
+          if (es[0].isIntersecting) { window.reGa('cta_view', { cta_variant: variant }); io.disconnect(); }
+        }, { threshold: 0.6 });
+        io.observe(shown);
+      }
+    }
     document.querySelectorAll('a[data-store="ios"]').forEach(function (a) {
       var loc = a.getAttribute('data-loc');
       var play = PLAY_URL && isAndroid;
@@ -199,7 +227,7 @@
         ? PLAY_URL + '&referrer=' + encodeURIComponent('utm_source=barofam_seo&utm_medium=web_button&utm_campaign=' + CT + '&utm_content=' + loc)
         : 'https://apps.apple.com/app/apple-store/id6838542750?pt=129858609&mt=8&ct=' + CT;
       a.addEventListener('click', function () {
-        window.reGa('store_download_click', { store_type: play ? 'google_play' : 'app_store', button_location: loc });
+        window.reGa('store_download_click', { store_type: play ? 'google_play' : 'app_store', button_location: loc, cta_variant: variant || '(none)' });
       });
     });
   </script>
