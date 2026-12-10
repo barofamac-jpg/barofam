@@ -64,6 +64,9 @@
     details.stage summary small { color: var(--muted); font-weight: 500; margin-left: 6px; }
     .cta { background: var(--bg); border-radius: 16px; padding: 22px 20px; margin: 6px 0; text-align: center; }
     .cta p { margin: 0 0 14px; font-size: 15px; }
+    .nextbox { border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin-top: 14px; text-align: center; }
+    .nextbox p { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+    .nextbox p b { color: var(--ink); font-size: 15px; }
     .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 999px;
       background: var(--key); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; transition: transform .1s; }
     .btn:active { transform: scale(.97); }
@@ -118,7 +121,7 @@
     // 설치 버튼 링크. 검색으로 정보를 보러 온 페이지라 랜딩처럼 App Store 자동 이동은 하지 않는다.
     //  - App Store: utm을 읽지 않아서 캠페인 토큰 ct(=utm_campaign 역할)로 페이지를 구분한다 → App Store Connect › 획득 › 캠페인
     //  - Google Play(PLAY_URL이 있고 안드로이드 기기일 때): referrer 안에 utm을 넣는다 → Play Console 획득 보고서
-    //    utm_content = 버튼 위치(seo_set 본문 · seo_footer 하단 띠 · seo_index 모음 페이지)
+    //    utm_content = 버튼 위치(seo_set 본문 · seo_next 다음 책 추천 · seo_footer 하단 띠 · seo_index 모음 페이지)
     var CT = 'seo_books_index';
     var PLAY_URL = '';
     var isAndroid = /Android/i.test(navigator.userAgent || '');
