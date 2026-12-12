@@ -30,27 +30,27 @@
    * hold = 손이 움직이기 전 머무는 시간(ms), type = 입력할 글자[[x, y, 글자], ...].
    */
   var FRAMES = [
-    { img: 1, step: 0, hold: 1600, tap: [395, 791], go: 'fade' },
+    { img: 1, step: 0, hold: 1100, tap: [395, 791], go: 'fade' },
     { img: 2, step: 0, tap: [395, 666], go: 'push' },
     { img: 3, step: 1, tap: [220, 428], go: 'push' },
     { img: 4, step: 1, tap: [200, 155], go: 'fade' },
     { img: 5, step: 1, tap: [220, 570], go: 'pop' },
     { img: 6, step: 1, tap: [220, 883], go: 'pop' },
-    { img: 7, step: 2, hold: 1200, tap: [42, 317], go: 'up' },
+    { img: 7, step: 2, hold: 800, tap: [42, 317], go: 'up' },
     { img: 8, step: 2, tap: [220, 803], go: 'up' },
     { img: 9, step: 2, tap: [322, 880], go: 'fade' },
     { img: 10, step: 2, tap: [220, 876], go: 'fade' },
-    { img: 11, step: 3, hold: 1300, tap: [160, 310], go: 'up' },
+    { img: 11, step: 3, hold: 900, tap: [160, 310], go: 'up' },
     { img: 12, step: 3, tap: [100, 764], go: 'push' },
-    { img: 13, step: 3, hold: 1900, tap: [220, 598], go: 'push' },
-    { img: 14, step: 4, hold: 1300, tap: [379, 879], go: 'up' },
+    { img: 13, step: 3, hold: 1300, tap: [220, 598], go: 'push' },
+    { img: 14, step: 4, hold: 900, tap: [379, 879], go: 'up' },
     { img: 15, step: 4, type: [[24, 166, 'book'], [24, 256, '책']], go: 'fade' },
     { img: 16, step: 5, tap: [220, 450], go: 'flip' },
-    { img: 17, step: 5, hold: 1300, tap: [290, 896], go: 'push' },
+    { img: 17, step: 5, hold: 900, tap: [290, 896], go: 'push' },
     { img: 18, step: 5, tap: [290, 896], go: 'fade' },
-    { img: 19, step: 5, hold: 1400, go: 'fade' },
-    { img: 20, step: 6, hold: 1700, tap: [220, 512], go: 'up' },
-    { img: 21, step: 6, hold: 2600, go: 'fade' }
+    { img: 19, step: 5, hold: 1000, go: 'fade' },
+    { img: 20, step: 6, hold: 1200, tap: [220, 512], go: 'up' },
+    { img: 21, step: 6, hold: 1800, go: 'fade' }
   ];
 
   var W = 440, H = 956; // 앱 화면 크기(포인트)
@@ -110,10 +110,10 @@
   function play() {
     var f = FRAMES[idx];
     later(function () {
-      if (f.type) return typeAll(f.type, 0, function () { later(next, 700); });
+      if (f.type) return typeAll(f.type, 0, function () { later(next, 450); });
       if (f.tap) return tapAt(f.tap, next);
       next();
-    }, f.hold || 900);
+    }, f.hold || 600);
   }
 
   /** 손을 [p] 위치로 옮겨 누른 뒤 [done]. */
@@ -123,8 +123,8 @@
     hand.style.top = py(p[1]);
     later(function () {
       hand.classList.add('press');
-      later(function () { hand.classList.remove('press'); done(); }, 320);
-    }, 520);
+      later(function () { hand.classList.remove('press'); done(); }, 240);
+    }, 380);
   }
 
   /** 입력칸에 글자를 한 자씩 친다. [list] = [[x, y, 글자], ...]. */
@@ -140,7 +140,7 @@
     var n = 0;
     (function step() {
       box.textContent = it[2].slice(0, ++n);
-      if (n < it[2].length) later(step, 170); else later(function () { typeAll(list, k + 1, done); }, 350);
+      if (n < it[2].length) later(step, 120); else later(function () { typeAll(list, k + 1, done); }, 250);
     })();
   }
 
