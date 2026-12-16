@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>자주 묻는 질문 - 루틴영어</title>
+<meta name="description" content="루틴영어 앱 사용법과 자주 묻는 질문: 루틴 만들기, 미루기, 책 순서 바꾸기, 단어장, 기록 백업과 휴대폰 변경, 공유하기 등." />
+<link rel="canonical" href="https://barofam.com/routine-english/faq.html" />
+<link rel="icon" type="image/png" href="icon.png" />
+<!--
+  자주 묻는 질문 페이지(2026-12-17). 웹과 앱이 같은 페이지를 쓴다.
+  - 앱 설정에서는 faq.html?from=app 으로 연다 → 위쪽 '루틴영어' 바로가기(.web-only)를 숨긴다.
+  - 질문마다 id가 있어 faq.html#backup 처럼 바로 열 수 있다(앱 화면에서 특정 질문으로 보낼 때).
+  - 질문 추가: 해당 주제의 <details class="qa" id="..."> 하나를 복사해 넣는다. 검색용 FAQ 표시는 아래 스크립트가 자동으로 만든다.
+-->
+<script>
+  // 앱에서 연 경우 표시(그리기 전에 붙여 바로가기가 잠깐 보였다 사라지지 않게)
+  if (/[?&]from=app\b/.test(location.search)) document.documentElement.classList.add('in-app');
+</script>
+<script src="analytics.js"></script>
+<style>
+  :root {
+    --text: #2f2f33;
+    --muted: #6f6f78;
+    --faint: #9a9aa4;
+    --line: #e4e4ea;
+    --bg: #ffffff;
+    --card: #fafafc;
+    --accent: #6A31A2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  header img { width: 28px; height: 28px; border-radius: 7px; }
+  header a { color: #8A38BB; text-decoration: none; font-weight: 800; font-size: 17px; }
+  h1 { font-size: 26px; margin: 28px 0 6px; letter-spacing: -.2px; }
+  .effective { margin: 0 0 28px; color: var(--faint); font-size: 14px; }
+  h2 {
+    font-size: 17px;
+    margin: 32px 0 8px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-inline-start: 20px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 12px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .callout {
+    margin: 24px 0;
+    padding: 16px 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    font-weight: 600;
+  }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 44px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--faint);
+    font-size: 13px;
+  }
+  .qa { border-bottom: 1px solid var(--line); }
+  .qa summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 16px 28px 16px 0;
+    font-weight: 700;
+    font-size: 16px;
+    position: relative;
+  }
+  .qa summary::-webkit-details-marker { display: none; }
+  .qa summary::after {
+    content: ""; position: absolute; right: 6px; top: 24px;
+    width: 8px; height: 8px; border-right: 2px solid var(--faint); border-bottom: 2px solid var(--faint);
+    transform: rotate(45deg); transition: transform .2s;
+  }
+  .qa[open] summary::after { transform: rotate(-135deg); top: 28px; }
+  .qa .a { padding: 0 0 18px; color: var(--text); }
+  .qa .a p:last-child { margin-bottom: 0; }
+  .lead { color: var(--muted); margin: 0 0 8px; }
+  .ask {
+    margin: 40px 0 0; padding: 22px 20px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 14px; text-align: center;
+  }
+  .ask p { margin: 0 0 14px; color: var(--muted); }
+  .ask b { display: block; color: var(--text); font-size: 17px; margin-bottom: 4px; }
+  .ask a.btn {
+    display: inline-block; padding: 11px 22px; border-radius: 999px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: 700;
+  }
+  .in-app .web-only { display: none; }
+  .in-app h1 { margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="web-only">
+    <img src="icon.png" alt="" />
+    <a href="./">루틴영어</a>
+  </header>
+  <h1>자주 묻는 질문</h1>
+  <p class="lead">궁금한 질문을 누르면 답이 펼쳐져요.</p>
+
+  <h2>시작하기</h2>
+  <details class="qa" id="free"><summary>정말 무료인가요?</summary><div class="a">
+    <p>네, 모든 기능을 무료로 쓸 수 있어요. 서비스 운영을 위해 화면에 작은 광고가 함께 보여요.</p>
+  </div></details>
+  <details class="qa" id="android"><summary>안드로이드에서도 쓸 수 있나요?</summary><div class="a">
+    <p>안드로이드 버전은 1월 출시 예정이에요. 지금은 아이폰·아이패드(App Store)에서 쓸 수 있어요.</p>
+    <p><a href="https://forms.gle/vbwGknsUA37LwXz66" target="_blank" rel="noopener">사전 체험을 신청</a>하시면 출시 전에 먼저 써 보실 수 있어요.</p>
+  </div></details>
+  <details class="qa" id="login"><summary>로그인을 꼭 해야 하나요?</summary><div class="a">
+    <p>아니요. 로그인 없이도 모든 기능을 바로 쓸 수 있어요.</p>
+    <p>다만 구글이나 애플 계정으로 로그인해 두면 기록이 계정에 안전하게 저장돼서, 휴대폰을 바꾸거나 앱을 다시 설치해도 이어서 쓸 수 있어요. 로그인 없이 쓰던 기록은 로그인하면 그대로 이어져요.</p>
+  </div></details>
+
+  <h2>루틴·할 일</h2>
+  <details class="qa" id="routine"><summary>루틴은 어떻게 만드나요?</summary><div class="a">
+    <p><b>루틴</b> 탭에서 새 루틴을 만들면 질문에 답하듯 차례로 고를 수 있어요.</p>
+    <p>활동(집중듣기·따라읽기·혼자읽기 등) → 하루 목표(몇 권, 몇 분) → 요일 → 읽을 책 세트 순서로 고르면 끝이에요. 책 세트를 연결하면 매일 읽을 책이 <b>오늘</b> 화면에 자동으로 생기고 진도도 챙겨 드려요.</p>
+  </div></details>
+  <details class="qa" id="edit-routine"><summary>하루 분량이나 요일을 바꾸고 싶어요</summary><div class="a">
+    <p><b>루틴</b> 탭에서 바꿀 루틴을 누르고, 오른쪽 위 <b>[수정]</b>에서 하루 분량·요일·시작일·종료일을 바꿀 수 있어요. 공휴일에 쉬고 싶다면 <b>공휴일 제외</b>를 켜 두세요.</p>
+  </div></details>
+  <details class="qa" id="skip"><summary>오늘 못 읽었어요. 미룰 수 있나요?</summary><div class="a">
+    <p>네. <b>오늘</b> 화면에서 할 일을 누르면 <b>[미루기]</b>로 그 할 일만 미룰 수 있고, 위쪽 <b>[전체 미루기]</b>로 오늘 할 일을 한 번에 미룰 수도 있어요.</p>
+    <p>잘못 미뤘다면 <b>[미루기 취소]</b>로 되돌릴 수 있어요.</p>
+  </div></details>
+  <details class="qa" id="add-today"><summary>루틴 말고 오늘만 할 일을 따로 넣을 수 있나요?</summary><div class="a">
+    <p>네. <b>오늘</b> 화면 오른쪽 아래 <b>[+]</b>를 누르면 오늘만 할 일을 추가할 수 있어요. 읽을 책을 검색해서 담을 수도 있어요.</p>
+  </div></details>
+  <details class="qa" id="uncheck"><summary>체크를 잘못 눌렀어요</summary><div class="a">
+    <p>체크된 동그라미를 한 번 더 누르면 완료가 취소돼요.</p>
+    <p>완료를 취소하면 그때 남긴 이해도와 읽은 기록도 함께 지워져요. 실수로 취소했다면 화면 아래 알림줄의 <b>[되돌리기]</b>를 바로 눌러 주세요.</p>
+  </div></details>
+
+  <h2>책·기록</h2>
+  <details class="qa" id="book-order"><summary>시리즈 책 순서를 갖고 있는 음원 순서에 맞게 바꿀 수 있나요?</summary><div class="a">
+    <p>네. <b>루틴</b> 탭에서 그 루틴을 누르면 진행할 책 목록이 나와요. 세트 아래 <b>[순서 변경]</b>을 누르고, 오른쪽 ≡를 잡거나 책 이름을 길게 눌러 원하는 순서로 옮기면 돼요.</p>
+    <p>아직 읽지 않은 책만 옮길 수 있어요. 이미 읽은 책은 기록이 꼬이지 않게 그 자리에 그대로 있어요.</p>
+  </div></details>
+  <details class="qa" id="own-book"><summary>목록에 없는 책은 어떻게 하나요?</summary><div class="a">
+    <p><b>라이브러리</b> 탭의 <b>내가 등록한 책</b>에서 직접 등록할 수 있어요. 여러 권을 묶어 <b>내가 만든 세트</b>로 만들면 루틴에도 연결할 수 있어요.</p>
+  </div></details>
+  <details class="qa" id="past-record"><summary>앱을 쓰기 전에 읽은 기록도 넣을 수 있나요?</summary><div class="a">
+    <p>네. <b>오늘</b> 화면 <b>[+]</b>에서 <b>기록 추가</b>를 고르면 지난 날에 이미 한 일을 남길 수 있어요.</p>
+  </div></details>
+  <details class="qa" id="read-count"><summary>책을 몇 번 읽었는지 어디서 보나요?</summary><div class="a">
+    <p>책을 누르면 나오는 <b>책 상세</b> 화면에서 총 몇 번 읽었는지, 언제 어떤 방법(집중듣기·따라읽기·혼자읽기)으로 읽었는지와 이해도를 한눈에 볼 수 있어요.</p>
+  </div></details>
+  <details class="qa" id="words"><summary>단어장·플래시카드는 어떻게 쓰나요?</summary><div class="a">
+    <p>책 상세 화면의 <b>단어장</b>에서 읽다가 모르는 단어를 책별로 모아 둘 수 있어요. 뜻을 적고 발음도 들을 수 있어요.</p>
+    <p><b>[학습하기]</b>를 누르면 플래시카드로 복습해요. 카드를 눌러 뜻을 확인하고, 아는 단어는 <b>[알아요]</b>로 표시하면 다음부터 모르는 단어만 골라 볼 수 있어요. 모든 책의 단어는 <b>라이브러리 › 단어장 모음</b>에서 한 번에 볼 수 있어요.</p>
+  </div></details>
+  <details class="qa" id="share"><summary>오늘 한 일을 다른 사람에게 공유할 수 있나요?</summary><div class="a">
+    <p>네. <b>오늘</b> 화면 위쪽 <b>[공유하기]</b>를 누르면 오늘 할 일과 완료한 내용을 예쁜 이미지로 공유·저장하거나 글로 복사할 수 있어요. 인증 카페나 가족 단톡방에 올리기 좋아요.</p>
+  </div></details>
+
+  <h2>아이·기기·계정</h2>
+  <details class="qa" id="children"><summary>아이가 여러 명이에요</summary><div class="a">
+    <p>아이를 최대 10명까지 추가할 수 있고, 아이마다 루틴과 기록이 따로 관리돼요. 화면 오른쪽 위 아이 이름을 눌러 아이를 바꾸거나 새로 추가할 수 있어요.</p>
+  </div></details>
+  <details class="qa" id="backup"><summary>휴대폰을 바꾸면 기록은 어떻게 되나요?</summary><div class="a">
+    <p>구글이나 애플 계정으로 로그인해 두었다면, 새 휴대폰에서 같은 계정으로 로그인만 하면 기록을 그대로 불러와요.</p>
+    <p>로그인하지 않고 쓰고 있다면 휴대폰을 바꾸기 전에 <b>설정</b>에서 로그인해 주세요. 그동안의 기록이 계정으로 이어져요.</p>
+  </div></details>
+  <details class="qa" id="two-devices"><summary>엄마·아빠 폰에서 같이 쓸 수 있나요?</summary><div class="a">
+    <p>네. 두 휴대폰에서 <b>같은 계정</b>으로 로그인하면 같은 기록을 함께 보고 체크할 수 있어요.</p>
+  </div></details>
+  <details class="qa" id="reminder"><summary>알림 시간을 바꾸고 싶어요</summary><div class="a">
+    <p><b>설정</b>에서 <b>할 일 알림</b>(활동이 있는 날 알려 줘요)과 <b>리마인드 알림</b>(할 일이 남아 있으면 다시 알려 줘요)을 각각 켜고 끄거나 시간을 바꿀 수 있어요.</p>
+    <p>알림이 오지 않는다면 휴대폰 설정에서 루틴영어 알림이 허용돼 있는지 확인해 주세요.</p>
+  </div></details>
+  <details class="qa" id="delete"><summary>탈퇴하면 기록은 어떻게 되나요?</summary><div class="a">
+    <p><b>설정 › 계정 › 계정 삭제</b>로 언제든 탈퇴할 수 있고, 저장된 모든 기록이 함께 지워져요. 지운 기록은 되살릴 수 없어요.</p>
+    <p>로그인하지 않고 쓴 기록은 마지막으로 이용한 달부터 최대 1년 뒤 지워져요. 자세한 내용은 <a href="privacy-policy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+  </div></details>
+
+  <div class="ask">
+    <b>찾는 답이 없나요?</b>
+    <p>궁금한 점을 남겨 주시면 이메일로 답해 드릴게요.<br />남긴 내용은 다른 사람에게 보이지 않아요.</p>
+    <a class="btn" id="ask" href="contact.html">문의 남기기</a>
+  </div>
+
+  <footer>&copy; barofam · <a href="terms.html">이용약관</a> · <a href="privacy-policy.html">개인정보처리방침</a></footer>
+</div>
+<script>
+  // 주소의 #id 질문은 펼쳐서 보여준다(앱에서 특정 질문으로 보낼 때).
+  var target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target && target.tagName === 'DETAILS') { target.open = true; target.scrollIntoView(); }
+
+  // 어떤 질문을 많이 여는지(faq_open), 문의 버튼(faq_ask) — 앱에서 왔는지(from)도 함께.
+  var from = document.documentElement.classList.contains('in-app') ? 'app' : 'web';
+  document.querySelectorAll('.qa').forEach(function (d) {
+    d.addEventListener('toggle', function () { if (d.open) window.reGa('faq_open', { faq_id: d.id, from: from }); });
+  });
+  document.getElementById('ask').addEventListener('click', function () { window.reGa('faq_ask', { from: from }); });
+
+  // 검색엔진용 FAQ 표시(질문·답을 위 목록에서 그대로 만든다 — 따로 관리할 필요 없음).
+  var ld = document.createElement('script');
+  ld.type = 'application/ld+json';
+  ld.textContent = JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: Array.prototype.map.call(document.querySelectorAll('.qa'), function (d) {
+      return { '@type': 'Question', name: d.querySelector('summary').textContent.trim(),
+        acceptedAnswer: { '@type': 'Answer', text: d.querySelector('.a').textContent.replace(/\s+/g, ' ').trim() } };
+    })
+  });
+  document.head.appendChild(ld);
+</script>
+</body>
+</html>
