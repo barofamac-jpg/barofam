@@ -111,6 +111,10 @@
   }
   .shots { display: flex; gap: 10px; margin: 4px 0 14px; align-items: flex-start; }
   .shots img { flex: 1 1 0; min-width: 0; max-width: 300px; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+  .warn { background: #FFF8E1; border: 1px solid #F3DFA2; border-radius: 10px; padding: 12px 14px; margin: 4px 0 12px; }
+  .warn > b { display: block; margin-bottom: 4px; color: #8A5A00; }
+  .warn p { margin: 0 0 6px; }
+  .warn p:last-child { margin: 0; }
   .in-app .web-only { display: none; }
   .in-app h1 { margin-top: 4px; }
 </style>
@@ -211,7 +215,11 @@
   </div></details>
   <details class="qa" id="backup"><summary>휴대폰을 바꾸면 기록은 어떻게 되나요?</summary><div class="a">
     <p>구글이나 애플 계정으로 로그인해 두었다면, 새 휴대폰에서 같은 계정으로 로그인만 하면 기록을 그대로 불러와요.</p>
-    <p>로그인하지 않고 쓰고 있다면 휴대폰을 바꾸기 전에 <b>설정</b>에서 로그인해 주세요. 그동안의 기록이 계정으로 이어져요.</p>
+    <div class="warn">
+      <b>주의해 주세요.</b>
+      <p>로그인하지 않고 사용하면 기록이 이 휴대폰에만 연결돼 있어요. 그래서 휴대폰을 바꾸거나 앱을 삭제하면 그동안의 기록을 다시 불러올 수 없어요.</p>
+      <p>로그인하지 않고 쓰고 있다면 휴대폰을 바꾸기 전에 <b>설정</b>에서 로그인해 주세요.</p>
+    </div>
   </div></details>
   <details class="qa" id="two-devices"><summary>엄마·아빠 폰에서 같이 쓸 수 있나요?</summary><div class="a">
     <p>네. 두 휴대폰에서 <b>같은 계정</b>으로 로그인하면 같은 기록을 함께 보고 체크할 수 있어요.</p>
