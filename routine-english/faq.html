@@ -95,7 +95,6 @@
     transform: rotate(45deg); transition: transform .2s;
   }
   .qa[open] summary::after { transform: rotate(-135deg); top: 28px; }
-  .qa .a { padding: 0 0 18px; color: var(--text); }
   .qa .a p:last-child { margin-bottom: 0; }
   .lead { color: var(--muted); margin: 0 0 8px; }
   .path { font-size: 14px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
@@ -117,6 +116,25 @@
   .warn p:last-child { margin: 0; }
   .warn ul { margin: 6px 0 0; padding-inline-start: 18px; }
   .warn li { margin-bottom: 4px; }
+  /* 질문(Q)·답(A)·주제 제목 구분 (2026-12-17 기획자) */
+  .wrap > h2 {
+    font-size: 18px; color: var(--accent); margin: 44px 0 4px; padding: 0 0 10px;
+    border-top: none; border-bottom: 2px solid var(--accent);
+  }
+  .qa summary { padding-left: 34px; }
+  .qa summary::before {
+    content: "Q"; position: absolute; left: 0; top: 16px; width: 24px; height: 24px; border-radius: 50%;
+    background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; line-height: 24px; text-align: center;
+  }
+  .qa .a {
+    position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px 14px 46px; margin: 0 0 16px; font-size: 15px;
+  }
+  .qa .a::before {
+    content: "A"; position: absolute; left: 14px; top: 15px; width: 24px; height: 24px; border-radius: 50%;
+    background: #E9DDF5; color: var(--accent); font-size: 13px; font-weight: 800; line-height: 24px; text-align: center;
+  }
+  .qa .a .shots { margin-bottom: 4px; }
   .in-app .web-only { display: none; }
   .in-app h1 { margin-top: 4px; }
 </style>
