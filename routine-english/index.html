@@ -444,32 +444,8 @@
       a.addEventListener('click', function () { logStore('app_store', a.getAttribute('data-loc')); });
     });
 
-    // 아이폰·아이패드 방문자: 페이지를 연 뒤 한 번 App Store를 바로 띄운다(같은 방문 중 한 번만).
-    // App Store를 닫고 돌아오면 이 소개 페이지가 그대로 보인다.
-    // 검색엔진·링크 미리보기 로봇은 페이지 내용을 그대로 봐야 해서 제외한다.
-    var ua = navigator.userAgent || '';
-    var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    var isBot = /bot|crawl|spider|slurp|facebookexternalhit|twitterbot|kakaotalk-scrap|yeti|daumoa|discordbot|whatsapp|telegrambot|applebot|preview/i.test(ua);
-    var opened = false;
-    try { opened = sessionStorage.getItem('re_store_opened') === '1'; } catch (e) {}
-    if (isIOS && !isBot && !opened) {
-      try { sessionStorage.setItem('re_store_opened', '1'); } catch (e) {}
-      var toast = document.createElement('div');
-      toast.textContent = 'App Store로 이동합니다…';
-      toast.style.cssText = 'position:fixed;bottom:16px;left:50%;transform:translateX(-50%);' +
-        'background:#222;color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;' +
-        'z-index:9999;box-shadow:0 2px 10px rgba(0,0,0,.2);';
-      document.body.appendChild(toast);
-      function dismissToast() { if (toast.parentNode) toast.remove(); }
-      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') dismissToast(); });
-      window.addEventListener('pageshow', dismissToast);
-      setTimeout(dismissToast, 4000);
-      logStore('app_store', 'auto_open');
-      // itms-apps: 주소는 App Store 앱을 바로 연다(사파리 탭은 이 페이지에 그대로 남는다).
-      // https 주소로 이동하면 탭이 애플 웹페이지로 바뀌어, 돌아와도 소개 페이지가 안 보인다.
-      var autoHref = iosHref.replace('https://', 'itms-apps://');
-      setTimeout(function () { location.href = autoHref; }, 800); // GA 전송 시간을 벌기 위한 지연
-    }
+    // App Store 자동 이동은 하지 않는다(2026-12-17 기획자): 소개 페이지를 그대로 보여 주고, 설치는 버튼으로.
+    // 바로 설치로 보내는 링크가 필요하면 짧은 주소 /routine-english/app 을 쓴다.
   </script>
   <script>
     // 스크롤 등장 효과: 섹션 제목·설명·카드·기능(글과 이미지)·FAQ를 화면에 들어올 때 아래에서 위로 보여준다.
