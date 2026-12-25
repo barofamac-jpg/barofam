@@ -13,20 +13,25 @@
 </head>
 <body style="font-family:-apple-system,'Apple SD Gothic Neo',sans-serif;text-align:center;padding:48px 20px;color:#444">
   <p>루틴영어로 이동하는 중이에요…</p>
-  <p><a href="https://apps.apple.com/app/id6838542750" style="color:#6A31A2">App Store에서 받기</a> · <a href="https://routine.barofam.com/" style="color:#6A31A2">소개 보기</a></p>
+  <p><a href="https://apps.apple.com/app/id6838542750" style="color:#6A31A2">App Store에서 받기</a> · <a href="https://play.google.com/store/apps/details?id=com.barofam.momeng.app" style="color:#6A31A2">Google Play에서 받기</a> · <a href="https://routine.barofam.com/" style="color:#6A31A2">소개 보기</a></p>
   <script>
-    // 아이폰·아이패드 → App Store, 그 밖(안드로이드는 1월 출시 전, PC)은 소개 페이지.
-    // 유입 정보(utm_*)는 App Store 캠페인 토큰(ct)이나 소개 페이지 주소로 그대로 넘긴다.
+    // 아이폰·아이패드 → App Store, 안드로이드 → Google Play, 그 밖(PC)은 소개 페이지.
+    // 유입 정보(utm_*)는 App Store 캠페인 토큰(ct), Google Play referrer, 소개 페이지 주소로 그대로 넘긴다.
     var q = new URLSearchParams(location.search);
     var ct = q.get('utm_campaign') || q.get('utm_source') || 'landing_web_app_link';
     var PT = '129858609'; // App Store Connect 캠페인 링크의 pt 값(제공자 ID). index.html · app/index.html 같게.
     var ua = navigator.userAgent || '';
     var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var isAndroid = /Android/i.test(ua);
     var dest = isIOS
       ? 'https://apps.apple.com/app/apple-store/id6838542750?' + (PT ? 'pt=' + PT + '&' : '') + 'ct=' + encodeURIComponent(ct) + '&mt=8'
+      : isAndroid
+      ? 'https://play.google.com/store/apps/details?id=com.barofam.momeng.app&referrer=' + encodeURIComponent(
+        'utm_source=' + (q.get('utm_source') || 'landing_web') + '&utm_medium=' + (q.get('utm_medium') || 'web_button') +
+        '&utm_campaign=' + ct + '&utm_content=' + (q.get('utm_content') || 'app_link'))
       : 'https://routine.barofam.com/' + location.search;
     // 스토어로 보낼 때만 스토어 클릭으로 남긴다(소개 페이지로 가는 경우는 페이지 방문으로 잡힌다).
-    if (isIOS) window.reGa('store_download_click', { store_type: 'app_store', button_location: 'app_link' });
+    if (isIOS || isAndroid) window.reGa('store_download_click', { store_type: isIOS ? 'app_store' : 'google_play', button_location: 'app_link' });
     setTimeout(function () { location.replace(dest); }, 300);
   </script>
 </body>
