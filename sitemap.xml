@@ -216,4 +216,139 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
   </url>
+  <url>
+    <loc>https://barofam.com/minicurling/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/minicurling/ko/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/minicurling/ja/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/minicurling/zh/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/minicurling/zh-hant/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/minicurling/es/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/minicurling/id/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/minicurling/fr/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/minicurling/de/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  </url>
 </urlset>

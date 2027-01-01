@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- mini_curling/tool/make_site.py가 만든 파일. 고칠 땐 그 도구나 store_listing.md를 고치고 다시 만든다.
+     스토어의 지원 주소로도 쓰므로 문의 안내를 빼면 안 된다. -->
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ミニカーリング｜2人で遊べる無料カーリングゲーム（1〜3人用）</title>
+  <meta name="description" content="スマホ1台で2人・3人対戦できるカーリングゲーム。ひとりで挑む48レベルとボット対戦も。暇つぶしにぴったりの無料カジュアルゲーム。ログイン不要、オフライン対応。" />
+  <link rel="canonical" href="https://barofam.com/minicurling/ja/" />
+  <link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+  <link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+  <link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+  <link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+  <link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+  <link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+  <link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ミニカーリング｜2人で遊べる無料カーリングゲーム（1〜3人用）" />
+  <meta property="og:description" content="スマホ1台で2人・3人対戦できるカーリングゲーム。ひとりで挑む48レベルとボット対戦も。暇つぶしにぴったりの無料カジュアルゲーム。ログイン不要、オフライン対応。" />
+  <meta property="og:image" content="https://barofam.com/minicurling/og.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:url" content="https://barofam.com/minicurling/ja/" />
+  <link rel="icon" type="image/png" href="/minicurling/icon.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "ミニカーリング", "description": "スマホ1台で2人・3人対戦できるカーリングゲーム。ひとりで挑む48レベルとボット対戦も。暇つぶしにぴったりの無料カジュアルゲーム。ログイン不要、オフライン対応。", "url": "https://barofam.com/minicurling/ja/", "image": "https://barofam.com/minicurling/icon.png", "inLanguage": "ja", "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "BARO & Co.", "url": "https://barofam.com/"}}</script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      color: #242424;
+      line-height: 1.7;
+      background: #fff;
+      -webkit-text-size-adjust: 100%;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 20px 20px 48px; text-align: center; }
+    .lang { position: relative; width: fit-content; margin-inline-start: auto; font-size: 14px; }
+    .lang summary { padding: 6px 14px; background: #fafafc; border: 1px solid #e4e4ea; border-radius: 8px; cursor: pointer; }
+    .lang div { position: absolute; z-index: 1; inset-inline-end: 0; margin-top: 4px; padding: 6px 0; background: #fff; border: 1px solid #e4e4ea; border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 0, 0, .1); }
+    .lang div a { display: block; padding: 7px 18px; white-space: nowrap; text-align: start; color: #242424; }
+    .icon { width: 96px; height: 96px; margin-top: 20px; border-radius: 22px; box-shadow: 0 4px 16px rgba(0, 0, 0, .12); }
+    h1 { font-size: 30px; font-weight: 600; margin: 16px 0 0; line-height: 1.35; letter-spacing: -.5px; }
+    h1 span { display: block; font-size: 20px; letter-spacing: 0; }
+    h2 { margin: 0; font-size: 17px; font-weight: 600; }
+    p { margin: 6px 0; font-size: 15px; color: #555; }
+    /* 한국어는 단어 중간에서 줄이 바뀌지 않게 한다. */
+    :lang(ko) p { word-break: keep-all; text-wrap: balance; }
+    .shots { display: flex; gap: 14px; margin-top: 28px; }
+    .shots img { flex: 1 1 0; min-width: 0; width: 100%; height: auto; border-radius: 18px; }
+    /* 좁은 화면에서는 사진이 너무 작아지지 않게 옆으로 밀어 본다. */
+    @media (max-width: 560px) {
+      .shots { margin-inline: -20px; padding-inline: 20px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 20px; }
+      .shots img { flex: 0 0 62%; scroll-snap-align: start; }
+    }
+    .about { max-width: 560px; margin: 36px auto 0; text-align: start; }
+    .about h2 { margin-top: 24px; }
+    .support { margin-top: 36px; padding-top: 22px; border-top: 1px solid #e8eaee; }
+    .policy { margin-top: 18px; font-size: 14px; }
+    a { color: #1f7a8c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .copyright { margin-top: 20px; color: #767676; font-size: 13px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <details class="lang"><summary>日本語</summary><div><a href="/minicurling/#en" lang="en">English</a><a href="/minicurling/ko/" lang="ko">한국어</a><a href="/minicurling/zh/" lang="zh-Hans">简体中文</a><a href="/minicurling/zh-hant/" lang="zh-Hant">繁體中文</a><a href="/minicurling/es/" lang="es">Español</a><a href="/minicurling/id/" lang="id">Bahasa Indonesia</a><a href="/minicurling/fr/" lang="fr">Français</a><a href="/minicurling/de/" lang="de">Deutsch</a></div></details>
+  <img class="icon" src="/minicurling/icon.png" width="96" height="96" alt="" />
+  <h1>ミニカーリング <span>まんなかを狙え</span></h1>
+  <p>引いて離すだけ！スマホ1台で2人・3人対戦できるカーリング。ひとり用の48レベルも。</p>
+  <div class="shots">
+    <img src="/minicurling/img/ja_1.jpg" width="540" height="1171" alt="1人・2人・3人で遊べるゲーム" />
+    <img src="/minicurling/img/ja_2.jpg" width="540" height="1171" alt="ミニカーリング：まんなかを狙え" />
+    <img src="/minicurling/img/ja_3.jpg" width="540" height="1171" alt="引いて離すだけ！スマホ1台で2人・3人対戦できるカーリング。ひとり用の48レベルも。" />
+  </div>
+  <div class="about">
+    <h2>通った氷は溶けていく</h2>
+    <p>ストーンが通ったところは溶けて、もっとすべりやすくなります。同じ力でも遠くまで進むので、氷の道をよく見て力を調節しましょう。</p>
+    <h2>スマホ1台でいっしょに</h2>
+    <p>2人で遊ぶ：赤と青が交互に投げます。<br />3人で遊ぶ：黄色も加わって3人で勝負。<br />ボットと対戦：ひとりのときは「やさしい」か「ふつう」を選んで勝負。<br />1・3・5ラウンドから選び、合計点の高い人が勝ちます。</p>
+    <h2>ひとりで挑む48レベル</h2>
+    <p>点線の円の中にストーンを止めればクリア！<br />じゃまなストーンをよけたり、はじいたり、黄色いストーンを押し入れたり。少しずつ新しい問題が出てきます。<br />使うストーンが少ないほど、星がたくさんもらえます。</p>
+    <h2>カーリングを知らなくても大丈夫</h2>
+    <p>点の数え方を絵で説明。はじめてでもすぐに遊べます。</p>
+    <h2>こんな方におすすめ</h2>
+    <p>友達や恋人、家族とさっと対戦したい方<br />おはじきのようにはじく手ごたえが好きな方<br />シンプルですっきりした画面が好きな方<br />ちょっとした暇つぶしに、気軽なカジュアルゲームを探している方<br />ログイン不要ですぐに始められ、インターネットがなくても遊べます。</p>
+  </div>
+  <div class="support">
+    <h2>お問い合わせ</h2>
+    <p>ご質問や不具合は、メールでお知らせください。</p>
+    <p><a href="mailto:baro3h.fam@gmail.com?subject=%E3%83%9F%E3%83%8B%E3%82%AB%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0" dir="ltr">baro3h.fam@gmail.com</a></p>
+    <p class="policy"><a href="/minicurling/privacy-policy.html">プライバシーポリシー</a></p>
+  </div>
+  <p class="copyright">&copy; 2027 BARO &amp; Co.</p>
+</div>
+</body>
+</html>

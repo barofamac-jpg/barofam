@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- mini_curling/tool/make_site.py가 만든 파일. 고칠 땐 그 도구나 store_listing.md를 고치고 다시 만든다.
+     스토어의 지원 주소로도 쓰므로 문의 안내를 빼면 안 된다. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    (function () {
+      if (location.hash === '#en') return;
+      var list = navigator.languages || [navigator.language || ''];
+      for (var i = 0; i < list.length; i++) {
+        var full = String(list[i] || '').toLowerCase();
+        var code = full.split('-')[0];
+        if (code === 'en') return;
+        if (code === 'in') code = 'id';
+        if (code === 'zh' && /hant|-(tw|hk|mo)/.test(full) && full.indexOf('hans') === -1) code = 'zh-hant';
+        if (['ko', 'ja', 'zh', 'zh-hant', 'es', 'id', 'fr', 'de'].indexOf(code) !== -1) {
+          location.replace('/minicurling/' + code + '/');
+          return;
+        }
+      }
+    })();
+  </script>
+  <title>Mini Curling: Free Curling Game for 1, 2 or 3 Players</title>
+  <meta name="description" content="A casual curling game for 2 or 3 players on one phone. 48 solo levels and a bot to beat. A free offline game to kill time, no sign-up." />
+  <link rel="canonical" href="https://barofam.com/minicurling/" />
+  <link rel="alternate" hreflang="en" href="https://barofam.com/minicurling/" />
+  <link rel="alternate" hreflang="ko" href="https://barofam.com/minicurling/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://barofam.com/minicurling/ja/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/minicurling/zh/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/minicurling/zh-hant/" />
+  <link rel="alternate" hreflang="es" href="https://barofam.com/minicurling/es/" />
+  <link rel="alternate" hreflang="id" href="https://barofam.com/minicurling/id/" />
+  <link rel="alternate" hreflang="fr" href="https://barofam.com/minicurling/fr/" />
+  <link rel="alternate" hreflang="de" href="https://barofam.com/minicurling/de/" />
+  <link rel="alternate" hreflang="x-default" href="https://barofam.com/minicurling/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mini Curling: Free Curling Game for 1, 2 or 3 Players" />
+  <meta property="og:description" content="A casual curling game for 2 or 3 players on one phone. 48 solo levels and a bot to beat. A free offline game to kill time, no sign-up." />
+  <meta property="og:image" content="https://barofam.com/minicurling/og.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:url" content="https://barofam.com/minicurling/" />
+  <link rel="icon" type="image/png" href="/minicurling/icon.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Mini Curling", "description": "A casual curling game for 2 or 3 players on one phone. 48 solo levels and a bot to beat. A free offline game to kill time, no sign-up.", "url": "https://barofam.com/minicurling/", "image": "https://barofam.com/minicurling/icon.png", "inLanguage": "en", "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "BARO & Co.", "url": "https://barofam.com/"}}</script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      color: #242424;
+      line-height: 1.7;
+      background: #fff;
+      -webkit-text-size-adjust: 100%;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 20px 20px 48px; text-align: center; }
+    .lang { position: relative; width: fit-content; margin-inline-start: auto; font-size: 14px; }
+    .lang summary { padding: 6px 14px; background: #fafafc; border: 1px solid #e4e4ea; border-radius: 8px; cursor: pointer; }
+    .lang div { position: absolute; z-index: 1; inset-inline-end: 0; margin-top: 4px; padding: 6px 0; background: #fff; border: 1px solid #e4e4ea; border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 0, 0, .1); }
+    .lang div a { display: block; padding: 7px 18px; white-space: nowrap; text-align: start; color: #242424; }
+    .icon { width: 96px; height: 96px; margin-top: 20px; border-radius: 22px; box-shadow: 0 4px 16px rgba(0, 0, 0, .12); }
+    h1 { font-size: 30px; font-weight: 600; margin: 16px 0 0; line-height: 1.35; letter-spacing: -.5px; }
+    h1 span { display: block; font-size: 20px; letter-spacing: 0; }
+    h2 { margin: 0; font-size: 17px; font-weight: 600; }
+    p { margin: 6px 0; font-size: 15px; color: #555; }
+    /* 한국어는 단어 중간에서 줄이 바뀌지 않게 한다. */
+    :lang(ko) p { word-break: keep-all; text-wrap: balance; }
+    .shots { display: flex; gap: 14px; margin-top: 28px; }
+    .shots img { flex: 1 1 0; min-width: 0; width: 100%; height: auto; border-radius: 18px; }
+    /* 좁은 화면에서는 사진이 너무 작아지지 않게 옆으로 밀어 본다. */
+    @media (max-width: 560px) {
+      .shots { margin-inline: -20px; padding-inline: 20px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 20px; }
+      .shots img { flex: 0 0 62%; scroll-snap-align: start; }
+    }
+    .about { max-width: 560px; margin: 36px auto 0; text-align: start; }
+    .about h2 { margin-top: 24px; }
+    .support { margin-top: 36px; padding-top: 22px; border-top: 1px solid #e8eaee; }
+    .policy { margin-top: 18px; font-size: 14px; }
+    a { color: #1f7a8c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .copyright { margin-top: 20px; color: #767676; font-size: 13px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <details class="lang"><summary>English</summary><div><a href="/minicurling/ko/" lang="ko">한국어</a><a href="/minicurling/ja/" lang="ja">日本語</a><a href="/minicurling/zh/" lang="zh-Hans">简体中文</a><a href="/minicurling/zh-hant/" lang="zh-Hant">繁體中文</a><a href="/minicurling/es/" lang="es">Español</a><a href="/minicurling/id/" lang="id">Bahasa Indonesia</a><a href="/minicurling/fr/" lang="fr">Français</a><a href="/minicurling/de/" lang="de">Deutsch</a></div></details>
+  <img class="icon" src="/minicurling/icon.png" width="96" height="96" alt="" />
+  <h1>Mini Curling <span>Take the Center</span></h1>
+  <p>Pull, let go, slide! Curling for 2 or 3 on one phone, plus 48 solo levels.</p>
+  <div class="shots">
+    <img src="/minicurling/img/en_1.jpg" width="540" height="1171" alt="1, 2 &amp; 3 Player Ice Game" />
+    <img src="/minicurling/img/en_2.jpg" width="540" height="1171" alt="Mini Curling: Take the Center" />
+    <img src="/minicurling/img/en_3.jpg" width="540" height="1171" alt="Pull, let go, slide! Curling for 2 or 3 on one phone, plus 48 solo levels." />
+  </div>
+  <div class="about">
+    <h2>THE ICE MELTS</h2>
+    <p>Ice gets slicker wherever a stone has passed. The same throw will go farther, so read the melted paths and adjust your power.</p>
+    <h2>PLAY TOGETHER ON ONE PHONE</h2>
+    <p>2 players: red and blue take turns.<br />3 players: yellow joins the match.<br />Play the bot: on your own? Pick easy or normal.<br />Choose 1, 3 or 5 rounds. The highest total score wins.</p>
+    <h2>48 SOLO LEVELS</h2>
+    <p>Stop a stone inside the dotted circle to clear the level.<br />Get around blockers, knock stones away, and push the yellow stone into place.<br />Use fewer stones to earn more stars.</p>
+    <h2>NEW TO CURLING? NO PROBLEM</h2>
+    <p>A simple picture shows how scoring works, so anyone can jump right in.</p>
+    <h2>GREAT FOR</h2>
+    <p>Quick matches with friends, partners and family<br />Anyone who loves the feel of a good knock-out shot<br />Fans of clean, simple games<br />Anyone looking for a quick casual game to kill time<br />No sign-up needed, and it works offline.</p>
+  </div>
+  <div class="support">
+    <h2>Contact</h2>
+    <p>Questions or problems? Email us.</p>
+    <p><a href="mailto:baro3h.fam@gmail.com?subject=Mini%20Curling" dir="ltr">baro3h.fam@gmail.com</a></p>
+    <p class="policy"><a href="/minicurling/privacy-policy.html">Privacy Policy</a></p>
+  </div>
+  <p class="copyright">&copy; 2027 BARO &amp; Co.</p>
+</div>
+</body>
+</html>
