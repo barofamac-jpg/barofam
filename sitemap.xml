@@ -6,7 +6,6 @@
   <url><loc>https://barofam.com/privacy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://barofam.com/drop_bingo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://barofam.com/splitall/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://barofam.com/flipall/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://barofam.com/guides/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://barofam.com/guides/gugudan/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://barofam.com/guides/bunsu-gicho/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -104,5 +103,117 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/grovii/ar/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/grovii/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/grovii/en/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/flipall/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/flipall/ko/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/flipall/ja/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/flipall/zh/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/flipall/zh-hant/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/flipall/es/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/flipall/id/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
+  </url>
+  <url>
+    <loc>https://barofam.com/flipall/ar/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
   </url>
 </urlset>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- one_line/tool/make_site.py가 만든 파일. 고칠 땐 그 도구나 store_listing.md를 고치고 다시 만든다.
+     스토어의 지원 주소로도 쓰므로 문의 안내를 빼면 안 된다. -->
+<html lang="ja" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flip All: 一筆書きパズル</title>
+  <meta name="description" content="一本の線でブロックをぜんぶひっくり返すパズル。60レベルと、毎日変わる今日のパズル！" />
+  <link rel="canonical" href="https://barofam.com/flipall/ja/" />
+  <link rel="alternate" hreflang="en" href="https://barofam.com/flipall/" />
+  <link rel="alternate" hreflang="ko" href="https://barofam.com/flipall/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://barofam.com/flipall/ja/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://barofam.com/flipall/zh/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://barofam.com/flipall/zh-hant/" />
+  <link rel="alternate" hreflang="es" href="https://barofam.com/flipall/es/" />
+  <link rel="alternate" hreflang="id" href="https://barofam.com/flipall/id/" />
+  <link rel="alternate" hreflang="ar" href="https://barofam.com/flipall/ar/" />
+  <link rel="alternate" hreflang="x-default" href="https://barofam.com/flipall/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Flip All: 一筆書きパズル" />
+  <meta property="og:description" content="一本の線でブロックをぜんぶひっくり返すパズル。60レベルと、毎日変わる今日のパズル！" />
+  <meta property="og:image" content="https://barofam.com/flipall/icon.png" />
+  <meta property="og:url" content="https://barofam.com/flipall/ja/" />
+  <link rel="icon" type="image/png" href="/flipall/icon.png" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      color: #242424;
+      line-height: 1.7;
+      background: #fff;
+      -webkit-text-size-adjust: 100%;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 20px 20px 48px; text-align: center; }
+    .lang { position: relative; width: fit-content; margin-inline-start: auto; font-size: 14px; }
+    .lang summary { padding: 6px 14px; background: #fafafc; border: 1px solid #e4e4ea; border-radius: 8px; cursor: pointer; }
+    .lang div { position: absolute; z-index: 1; inset-inline-end: 0; margin-top: 4px; padding: 6px 0; background: #fff; border: 1px solid #e4e4ea; border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 0, 0, .1); }
+    .lang div a { display: block; padding: 7px 18px; white-space: nowrap; text-align: start; color: #242424; }
+    .icon { width: 96px; height: 96px; margin-top: 20px; border-radius: 22px; box-shadow: 0 4px 16px rgba(0, 0, 0, .12); }
+    h1 { font-size: 30px; font-weight: 600; margin: 16px 0 0; line-height: 1.35; letter-spacing: -.5px; }
+    h1 span { display: block; font-size: 20px; letter-spacing: 0; }
+    h2 { margin: 0; font-size: 17px; font-weight: 600; }
+    p { margin: 6px 0; font-size: 15px; color: #555; }
+    /* 한국어는 단어 중간에서 줄이 바뀌지 않게 한다. */
+    :lang(ko) p { word-break: keep-all; text-wrap: balance; }
+    .shots { display: flex; gap: 14px; margin-top: 28px; }
+    .shots img { flex: 1 1 0; min-width: 0; width: 100%; height: auto; border-radius: 18px; }
+    /* 좁은 화면에서는 사진이 너무 작아지지 않게 옆으로 밀어 본다. */
+    @media (max-width: 560px) {
+      .shots { margin-inline: -20px; padding-inline: 20px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 20px; }
+      .shots img { flex: 0 0 62%; scroll-snap-align: start; }
+    }
+    .about { max-width: 560px; margin: 36px auto 0; text-align: start; }
+    .about h2 { margin-top: 24px; }
+    .support { margin-top: 36px; padding-top: 22px; border-top: 1px solid #e8eaee; }
+    .policy { margin-top: 18px; font-size: 14px; }
+    a { color: #d84315; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .copyright { margin-top: 20px; color: #767676; font-size: 13px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <details class="lang"><summary>日本語</summary><div><a href="/flipall/#en" lang="en">English</a><a href="/flipall/ko/" lang="ko">한국어</a><a href="/flipall/zh/" lang="zh-Hans">简体中文</a><a href="/flipall/zh-hant/" lang="zh-Hant">繁體中文</a><a href="/flipall/es/" lang="es">Español</a><a href="/flipall/id/" lang="id">Bahasa Indonesia</a><a href="/flipall/ar/" lang="ar">العربية</a></div></details>
+  <img class="icon" src="/flipall/icon.png" width="96" height="96" alt="" />
+  <h1>Flip All <span>一筆書きパズル</span></h1>
+  <p>一本の線でブロックをぜんぶひっくり返すパズル。60レベルと、毎日変わる今日のパズル！</p>
+  <div class="shots">
+    <img src="/flipall/img/ja_1.jpg" width="540" height="1171" alt="一本の線でぜんぶひっくり返そう" />
+    <img src="/flipall/img/ja_2.jpg" width="540" height="1171" alt="Flip All: 一筆書きパズル" />
+    <img src="/flipall/img/ja_3.jpg" width="540" height="1171" alt="一本の線でブロックをぜんぶひっくり返すパズル。60レベルと、毎日変わる今日のパズル！" />
+  </div>
+  <div class="about">
+    <h2>ルールはひとつ</h2>
+    <p>丸から始めて、指でなぞるだけ。一度通ったブロックはもう通れないので、どこから進むかが大切です。</p>
+    <h2>少しずつ難しくなる60レベル</h2>
+    <p>小さな盤面から気軽に始めて、だんだん大きな盤面へ。<br />レベル11からは、数字のある盤面も登場。1、2、3…と順番に通りながら、すべてのブロックをひっくり返します。<br />どの問題にも必ず解き方があります。</p>
+    <h2>毎日変わる「今日のパズル」</h2>
+    <p>1日1問、同じ日にはみんなが同じ問題に挑戦します。毎日解くと、連続日数が記録されます。</p>
+    <h2>行き詰まっても大丈夫</h2>
+    <p>道を間違えたら、来た道をなぞって戻ればOK。<br />どうしてもわからないときは、ヒントが次の道を教えてくれます。<br />ヒントなしで解けば星3つ！</p>
+  </div>
+  <div class="support">
+    <h2>お問い合わせ</h2>
+    <p>ご質問や不具合は、メールでお知らせください。</p>
+    <p><a href="mailto:baro3h.fam@gmail.com?subject=Flip%20All" dir="ltr">baro3h.fam@gmail.com</a></p>
+    <p class="policy"><a href="/flipall/privacy-policy.html">プライバシーポリシー</a></p>
+  </div>
+  <p class="copyright">&copy; 2027 BARO &amp; Co.</p>
+</div>
+</body>
+</html>
